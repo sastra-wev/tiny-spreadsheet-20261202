@@ -35,7 +35,7 @@ const cv=(c,r)=>{const x=at[r*32+c];if(x===undefined)return null;if(!x.f)return 
 const ag=(a,m)=>{let s=0,c=0,z=0;const eat=v=>{if(e(v))return v;if(typeof v=='number'){s+=v;c++;if(c==1||(m==2?v<z:m==3&&v>z))z=v;}return null;};
 for(const x of a){const q=rc(x);if(q!==null){for(const v of cl(q)){const r=eat(v);if(r)return r;}}else{const r=eat(tn(ev(x)));if(r)return r;}}
 return m==0?fi(s):m==1?(c==0?ED:fi(s/c)):c==0?0:z;};
-const sd=(a,lf)=>{const t=tt(ev(a[0]));if(e(t))return t;const n=a.length==2?wh(tn(ev(a[1]))):1;return lf?t.slice(0,n):t.slice(-n);},pt=(a,k)=>{const n=Math.floor(tn(ev(a[0])));return n<61||n>2958465?EU:s2d(n)[k];},lk2=a=>[ev(a[0]),rc(a[1])];
+const sd=(a,lf)=>{const t=tt(ev(a[0]));if(e(t))return t;const n=a.length==2?wh(tn(ev(a[1]))):1;return lf?t.slice(0,n):t.slice(-n);},pt=(a,k)=>{const v=tn(ev(a[0]));if(e(v))return v;const n=Math.floor(v);return n<61||n>2958465?EU:s2d(n)[k];},lk2=a=>[ev(a[0]),rc(a[1])];
 const FN={
 SUM:a=>ag(a,0),AVERAGE:a=>ag(a,1),MIN:a=>ag(a,2),MAX:a=>ag(a,3),
 COUNT:a=>{let n=0;for(const g of a){const q=rc(g);if(q!==null){for(const v of cl(q))if(typeof v=='number')n++;continue;}const v=ev(g);if(typeof v=='number')n++;else if(typeof v=='boolean'||(typeof v=='string'&&!e(tn(v))))n++;}return n;},
